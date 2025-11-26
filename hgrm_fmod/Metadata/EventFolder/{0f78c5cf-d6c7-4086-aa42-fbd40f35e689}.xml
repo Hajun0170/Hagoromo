@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EventFolder" id="{0f78c5cf-d6c7-4086-aa42-fbd40f35e689}">
+		<property name="name">
+			<value>Commands</value>
+		</property>
+		<relationship name="folder">
+			<destination>{92398ad0-bfeb-434a-a880-b1e5ce83cd7c}</destination>
+		</relationship>
+	</object>
+</objects>

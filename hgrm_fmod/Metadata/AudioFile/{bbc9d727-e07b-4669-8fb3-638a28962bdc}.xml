@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{bbc9d727-e07b-4669-8fb3-638a28962bdc}">
+		<property name="assetPath">
+			<value>拍子木1.mp3</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.75755102040816324</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{b03dfc33-c9d1-433b-9973-54a95ee05dc5}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{8c11e69f-adf1-4705-9fe9-181d5af1fc3a}">
+		<property name="assetPath">
+			<value>바위 떨어지는 소리.mp3</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.296</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{b03dfc33-c9d1-433b-9973-54a95ee05dc5}</destination>
+		</relationship>
+	</object>
+</objects>

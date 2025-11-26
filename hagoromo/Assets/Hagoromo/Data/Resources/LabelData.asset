@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e18c65b7b1df47840966478b27905959, type: 3}
+  m_Name: LabelData
+  m_EditorClassIdentifier: 
+  labels:
+  - Key: ptn_obj
+    Name: 
+    sprite: {fileID: 0}
+    gobject: {fileID: 4554468269418953587, guid: a541501be920f1e459fe07e94c446898, type: 3}
+  - Key: up_unfill
+    Name: 
+    sprite: {fileID: 21300000, guid: 5fac692679e78b44aa0788c24e4b7a76, type: 3}
+    gobject: {fileID: 0}
+  - Key: up_fill
+    Name: 
+    sprite: {fileID: 21300000, guid: bf587054333b1714eb8b4c7e432a68fb, type: 3}
+    gobject: {fileID: 0}
+  - Key: down_unfill
+    Name: 
+    sprite: {fileID: 21300000, guid: 7f52972ec29858446a1ba7879a56bf6b, type: 3}
+    gobject: {fileID: 0}
+  - Key: down_fill
+    Name: 
+    sprite: {fileID: 21300000, guid: 66942e04454ff3a4fb4101b0f787b741, type: 3}
+    gobject: {fileID: 0}
+  - Key: left_unfill
+    Name: 
+    sprite: {fileID: 21300000, guid: 19858a032a3fad94c8e077d1e3a5cd27, type: 3}
+    gobject: {fileID: 0}
+  - Key: left_fill
+    Name: 
+    sprite: {fileID: 21300000, guid: e3a8ffa9d2b1b654ba4e839796259157, type: 3}
+    gobject: {fileID: 0}
+  - Key: right_unfill
+    Name: 
+    sprite: {fileID: 21300000, guid: 95e9b5c085fab2c45ab74927a014ddda, type: 3}
+    gobject: {fileID: 0}
+  - Key: right_fill
+    Name: 
+    sprite: {fileID: 21300000, guid: d5056d77ec0f094498bca788a356c8e2, type: 3}
+    gobject: {fileID: 0}
+  - Key: laonnu
+    Name: 
+    sprite: {fileID: 21300000, guid: 5d2131b46a1586243ac5978bbe5c5a3c, type: 3}
+    gobject: {fileID: 0}
+  - Key: wop
+    Name: 
+    sprite: {fileID: 21300000, guid: f3fb59cccb6d2864fbef09f7116267b9, type: 3}
+    gobject: {fileID: 0}
+  - Key: slaughter
+    Name: 
+    sprite: {fileID: 21300000, guid: ffb61e0befdc3d7408607aa5916fdfa4, type: 3}
+    gobject: {fileID: 0}
+  - Key: crawler
+    Name: 
+    sprite: {fileID: 21300000, guid: c0ae18a892491334cb9a5c47e25067d8, type: 3}
+    gobject: {fileID: 0}

@@ -1,0 +1,551 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c091f75c9c7eef74dbef3b8d933b9e73, type: 3}
+  m_Name: piano_2_chart_easy
+  m_EditorClassIdentifier: 
+  pulse: 0.5
+  code: piano_2_easy
+  notes:
+  - position: 0
+    startTime: 0.5
+    endTime: 1
+    active: 1
+    gone_judge: 0
+    number: 0
+  - position: 0
+    startTime: 2
+    endTime: 2.5
+    active: 1
+    gone_judge: 0
+    number: 1
+  - position: 0
+    startTime: 4
+    endTime: 4.5
+    active: 1
+    gone_judge: 0
+    number: 2
+  - position: 0
+    startTime: 6
+    endTime: 6.5
+    active: 1
+    gone_judge: 0
+    number: 3
+  - position: 0
+    startTime: 8.5
+    endTime: 9
+    active: 1
+    gone_judge: 0
+    number: 4
+  - position: 3
+    startTime: 10
+    endTime: 10.5
+    active: 1
+    gone_judge: 0
+    number: 5
+  - position: 3
+    startTime: 11.5
+    endTime: 12
+    active: 1
+    gone_judge: 0
+    number: 6
+  - position: 0
+    startTime: 14
+    endTime: 14.5
+    active: 1
+    gone_judge: 0
+    number: 7
+  - position: 3
+    startTime: 15.5
+    endTime: 16
+    active: 1
+    gone_judge: 0
+    number: 8
+  - position: 0
+    startTime: 16
+    endTime: 16.5
+    active: 1
+    gone_judge: 0
+    number: 9
+  - position: 3
+    startTime: 17.5
+    endTime: 18
+    active: 1
+    gone_judge: 0
+    number: 10
+  - position: 0
+    startTime: 18
+    endTime: 18.5
+    active: 1
+    gone_judge: 0
+    number: 11
+  - position: 3
+    startTime: 19.5
+    endTime: 20
+    active: 1
+    gone_judge: 0
+    number: 12
+  - position: 0
+    startTime: 20
+    endTime: 20.5
+    active: 1
+    gone_judge: 0
+    number: 13
+  - position: 3
+    startTime: 21.5
+    endTime: 22
+    active: 1
+    gone_judge: 0
+    number: 14
+  - position: 3
+    startTime: 23
+    endTime: 23.5
+    active: 1
+    gone_judge: 0
+    number: 15
+  - position: 0
+    startTime: 23.5
+    endTime: 24
+    active: 1
+    gone_judge: 0
+    number: 16
+  - position: 3
+    startTime: 25
+    endTime: 25.5
+    active: 1
+    gone_judge: 0
+    number: 17
+  - position: 0
+    startTime: 25.5
+    endTime: 26
+    active: 1
+    gone_judge: 0
+    number: 18
+  - position: 0
+    startTime: 27.5
+    endTime: 28
+    active: 1
+    gone_judge: 0
+    number: 19
+  - position: 3
+    startTime: 27.5
+    endTime: 28
+    active: 1
+    gone_judge: 0
+    number: 20
+  - position: 3
+    startTime: 28.5
+    endTime: 29
+    active: 1
+    gone_judge: 0
+    number: 21
+  - position: 3
+    startTime: 29.5
+    endTime: 30
+    active: 1
+    gone_judge: 0
+    number: 22
+  - position: 3
+    startTime: 30.5
+    endTime: 31
+    active: 1
+    gone_judge: 0
+    number: 23
+  - position: 0
+    startTime: 30.5
+    endTime: 31
+    active: 1
+    gone_judge: 0
+    number: 24
+  - position: 0
+    startTime: 32
+    endTime: 32.5
+    active: 1
+    gone_judge: 0
+    number: 25
+  - position: 1
+    startTime: 33
+    endTime: 33.5
+    active: 1
+    gone_judge: 0
+    number: 26
+  - position: 2
+    startTime: 34
+    endTime: 34.5
+    active: 1
+    gone_judge: 0
+    number: 27
+  - position: 0
+    startTime: 35
+    endTime: 35.5
+    active: 1
+    gone_judge: 0
+    number: 28
+  - position: 3
+    startTime: 36
+    endTime: 36.5
+    active: 1
+    gone_judge: 0
+    number: 29
+  - position: 3
+    startTime: 37
+    endTime: 37.5
+    active: 1
+    gone_judge: 0
+    number: 30
+  - position: 0
+    startTime: 38
+    endTime: 38.5
+    active: 1
+    gone_judge: 0
+    number: 31
+  - position: 0
+    startTime: 40
+    endTime: 40.5
+    active: 1
+    gone_judge: 0
+    number: 32
+  - position: 3
+    startTime: 40
+    endTime: 40.5
+    active: 1
+    gone_judge: 0
+    number: 33
+  - position: 3
+    startTime: 41
+    endTime: 41.5
+    active: 1
+    gone_judge: 0
+    number: 34
+  - position: 0
+    startTime: 42.5
+    endTime: 43
+    active: 1
+    gone_judge: 0
+    number: 35
+  - position: 3
+    startTime: 44.5
+    endTime: 45
+    active: 1
+    gone_judge: 0
+    number: 36
+  - position: 0
+    startTime: 45
+    endTime: 45.5
+    active: 1
+    gone_judge: 0
+    number: 37
+  - position: 3
+    startTime: 46
+    endTime: 46.5
+    active: 1
+    gone_judge: 0
+    number: 38
+  - position: 0
+    startTime: 47
+    endTime: 47.5
+    active: 1
+    gone_judge: 0
+    number: 39
+  - position: 2
+    startTime: 48.5
+    endTime: 49
+    active: 1
+    gone_judge: 0
+    number: 40
+  - position: 3
+    startTime: 49.5
+    endTime: 50
+    active: 1
+    gone_judge: 0
+    number: 41
+  - position: 3
+    startTime: 51
+    endTime: 51.5
+    active: 1
+    gone_judge: 0
+    number: 42
+  - position: 0
+    startTime: 52
+    endTime: 52.5
+    active: 1
+    gone_judge: 0
+    number: 43
+  - position: 3
+    startTime: 53
+    endTime: 53.5
+    active: 1
+    gone_judge: 0
+    number: 44
+  - position: 0
+    startTime: 54
+    endTime: 54.5
+    active: 1
+    gone_judge: 0
+    number: 45
+  - position: 3
+    startTime: 54.5
+    endTime: 55
+    active: 1
+    gone_judge: 0
+    number: 46
+  - position: 3
+    startTime: 56.5
+    endTime: 57
+    active: 1
+    gone_judge: 0
+    number: 47
+  - position: 3
+    startTime: 58.5
+    endTime: 59
+    active: 1
+    gone_judge: 0
+    number: 48
+  - position: 1
+    startTime: 59
+    endTime: 59.5
+    active: 1
+    gone_judge: 0
+    number: 49
+  - position: 3
+    startTime: 60.5
+    endTime: 61
+    active: 1
+    gone_judge: 0
+    number: 50
+  - position: 1
+    startTime: 61
+    endTime: 61.5
+    active: 1
+    gone_judge: 0
+    number: 51
+  - position: 3
+    startTime: 62.5
+    endTime: 63
+    active: 1
+    gone_judge: 0
+    number: 52
+  - position: 1
+    startTime: 63
+    endTime: 63.5
+    active: 1
+    gone_judge: 0
+    number: 53
+  - position: 3
+    startTime: 64.5
+    endTime: 65
+    active: 1
+    gone_judge: 0
+    number: 54
+  - position: 1
+    startTime: 66
+    endTime: 66.5
+    active: 1
+    gone_judge: 0
+    number: 55
+  - position: 3
+    startTime: 66.5
+    endTime: 67
+    active: 1
+    gone_judge: 0
+    number: 56
+  - position: 1
+    startTime: 67
+    endTime: 67.5
+    active: 1
+    gone_judge: 0
+    number: 57
+  - position: 3
+    startTime: 67.5
+    endTime: 68
+    active: 1
+    gone_judge: 0
+    number: 58
+  - position: 1
+    startTime: 68.5
+    endTime: 69
+    active: 1
+    gone_judge: 0
+    number: 59
+  - position: 3
+    startTime: 69.5
+    endTime: 70
+    active: 1
+    gone_judge: 0
+    number: 60
+  - position: 1
+    startTime: 70.5
+    endTime: 71
+    active: 1
+    gone_judge: 0
+    number: 61
+  - position: 1
+    startTime: 72
+    endTime: 72.5
+    active: 1
+    gone_judge: 0
+    number: 62
+  - position: 3
+    startTime: 73.5
+    endTime: 74
+    active: 1
+    gone_judge: 0
+    number: 63
+  - position: 1
+    startTime: 74
+    endTime: 74.5
+    active: 1
+    gone_judge: 0
+    number: 64
+  - position: 3
+    startTime: 75.5
+    endTime: 76
+    active: 1
+    gone_judge: 0
+    number: 65
+  - position: 1
+    startTime: 76
+    endTime: 76.5
+    active: 1
+    gone_judge: 0
+    number: 66
+  - position: 3
+    startTime: 77.5
+    endTime: 78
+    active: 1
+    gone_judge: 0
+    number: 67
+  - position: 1
+    startTime: 78
+    endTime: 78.5
+    active: 1
+    gone_judge: 0
+    number: 68
+  - position: 3
+    startTime: 78.5
+    endTime: 79
+    active: 1
+    gone_judge: 0
+    number: 69
+  - position: 0
+    startTime: 79.5
+    endTime: 80
+    active: 1
+    gone_judge: 0
+    number: 70
+  - position: 1
+    startTime: 80
+    endTime: 80.5
+    active: 1
+    gone_judge: 0
+    number: 71
+  - position: 1
+    startTime: 82
+    endTime: 82.5
+    active: 1
+    gone_judge: 0
+    number: 72
+  - position: 3
+    startTime: 82.5
+    endTime: 83
+    active: 1
+    gone_judge: 0
+    number: 73
+  - position: 1
+    startTime: 84
+    endTime: 84.5
+    active: 1
+    gone_judge: 0
+    number: 74
+  - position: 3
+    startTime: 84.5
+    endTime: 85
+    active: 1
+    gone_judge: 0
+    number: 75
+  - position: 1
+    startTime: 86
+    endTime: 86.5
+    active: 1
+    gone_judge: 0
+    number: 76
+  - position: 3
+    startTime: 86.5
+    endTime: 87
+    active: 1
+    gone_judge: 0
+    number: 77
+  - position: 3
+    startTime: 88.5
+    endTime: 89
+    active: 1
+    gone_judge: 0
+    number: 78
+  - position: 1
+    startTime: 89
+    endTime: 89.5
+    active: 1
+    gone_judge: 0
+    number: 79
+  - position: 3
+    startTime: 90.5
+    endTime: 91
+    active: 1
+    gone_judge: 0
+    number: 80
+  - position: 1
+    startTime: 91
+    endTime: 91.5
+    active: 1
+    gone_judge: 0
+    number: 81
+  - position: 3
+    startTime: 92.5
+    endTime: 93
+    active: 1
+    gone_judge: 0
+    number: 82
+  - position: 1
+    startTime: 93
+    endTime: 93.5
+    active: 1
+    gone_judge: 0
+    number: 83
+  - position: 3
+    startTime: 94
+    endTime: 94.5
+    active: 1
+    gone_judge: 0
+    number: 84
+  - position: 2
+    startTime: 95.5
+    endTime: 96
+    active: 1
+    gone_judge: 0
+    number: 85
+  - position: 2
+    startTime: 97.5
+    endTime: 98
+    active: 1
+    gone_judge: 0
+    number: 86
+  - position: 2
+    startTime: 99.5
+    endTime: 100
+    active: 1
+    gone_judge: 0
+    number: 87
+  - position: 0
+    startTime: 100
+    endTime: 100.5
+    active: 1
+    gone_judge: 0
+    number: 88

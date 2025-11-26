@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{37d6d70d-d2a3-4b26-b6fb-b2d3b5487fc4}">
+		<property name="assetPath">
+			<value>answer3.mp3</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.0187755102040816</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{b03dfc33-c9d1-433b-9973-54a95ee05dc5}</destination>
+		</relationship>
+	</object>
+</objects>

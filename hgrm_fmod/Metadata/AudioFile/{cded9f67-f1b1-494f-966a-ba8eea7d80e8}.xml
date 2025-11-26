@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{cded9f67-f1b1-494f-966a-ba8eea7d80e8}">
+		<property name="assetPath">
+			<value>가죽신 달리는 소리.mp3</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>11.676734693877551</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{b03dfc33-c9d1-433b-9973-54a95ee05dc5}</destination>
+		</relationship>
+	</object>
+</objects>

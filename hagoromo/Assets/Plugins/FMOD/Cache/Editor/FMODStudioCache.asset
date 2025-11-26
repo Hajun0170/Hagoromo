@@ -1,0 +1,1407 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8135999331081292365
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SE/papa
+  m_EditorClassIdentifier: 
+  Path: event:/SE/papa
+  Guid:
+    Data1: 801953918
+    Data2: 1127343760
+    Data3: 1977270668
+    Data4: 1583939249
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-7429136661299360398
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/wrong1
+  m_EditorClassIdentifier: 
+  Path: event:/wrong1
+  Guid:
+    Data1: 177876335
+    Data2: 1286839177
+    Data3: -1653842557
+    Data4: 1713196585
+  Banks:
+  - {fileID: 3889270325034762719}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-7122205327900052524
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Piano/B
+  m_EditorClassIdentifier: 
+  Path: event:/Piano/B
+  Guid:
+    Data1: 289216672
+    Data2: 1238870912
+    Data3: -1935763014
+    Data4: -458776755
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-7018922181146055248
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Commands/Right
+  m_EditorClassIdentifier: 
+  Path: event:/Commands/Right
+  Guid:
+    Data1: 600137354
+    Data2: 1174762999
+    Data3: -776010351
+    Data4: 1240853414
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-6996745525728929112
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SE/pa
+  m_EditorClassIdentifier: 
+  Path: event:/SE/pa
+  Guid:
+    Data1: 673341323
+    Data2: 1208190426
+    Data3: 1217585058
+    Data4: 1669035775
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-6907729702251888868
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Piano_2
+  m_EditorClassIdentifier: 
+  Path: event:/Piano_2
+  Guid:
+    Data1: 2065930698
+    Data2: 1253862259
+    Data3: 289326734
+    Data4: -1299206411
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-6890602527149147669
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/BGM/peaceful
+  m_EditorClassIdentifier: 
+  Path: event:/BGM/peaceful
+  Guid:
+    Data1: -697641072
+    Data2: 1168874516
+    Data3: -1630041709
+    Data4: 1483769154
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-6628661716055859475
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SE/rustle
+  m_EditorClassIdentifier: 
+  Path: event:/SE/rustle
+  Guid:
+    Data1: -1078217436
+    Data2: 1151845668
+    Data3: -1473940050
+    Data4: -1079216572
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-6460455821795437680
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Commands/SE
+  m_EditorClassIdentifier: 
+  Path: event:/Commands/SE
+  Guid:
+    Data1: 467657481
+    Data2: 1083416990
+    Data3: 1190556553
+    Data4: -257851530
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-6322063284404926488
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/BGM/ending
+  m_EditorClassIdentifier: 
+  Path: event:/BGM/ending
+  Guid:
+    Data1: 2039167757
+    Data2: 1262143622
+    Data3: -1955213434
+    Data4: -159467988
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-5350219759968422970
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SE/Frog Howling
+  m_EditorClassIdentifier: 
+  Path: event:/SE/Frog Howling
+  Guid:
+    Data1: -141435073
+    Data2: 1320805625
+    Data3: 567520687
+    Data4: 2117595744
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-5175590276472837238
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/BGM/dance_of_god
+  m_EditorClassIdentifier: 
+  Path: event:/BGM/dance_of_god
+  Guid:
+    Data1: -1823872544
+    Data2: 1231101091
+    Data3: -920949832
+    Data4: -199761430
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-4790281759248220512
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/wrong3
+  m_EditorClassIdentifier: 
+  Path: event:/wrong3
+  Guid:
+    Data1: 167502094
+    Data2: 1291471187
+    Data3: -1127109454
+    Data4: 1657835092
+  Banks:
+  - {fileID: 3889270325034762719}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-4637625177263993224
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Piano/G
+  m_EditorClassIdentifier: 
+  Path: event:/Piano/G
+  Guid:
+    Data1: -410938721
+    Data2: 1238200397
+    Data3: 2023696777
+    Data4: 1654724239
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-4199212146186214413
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Piano_1
+  m_EditorClassIdentifier: 
+  Path: event:/Piano_1
+  Guid:
+    Data1: -814679098
+    Data2: 1256764615
+    Data3: -1086208834
+    Data4: 151774077
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-4166670954703938565
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Scene1_mini
+  m_EditorClassIdentifier: 
+  Path: event:/Scene1_mini
+  Guid:
+    Data1: -937661179
+    Data2: 1158565443
+    Data3: -1463598433
+    Data4: 2064263112
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-4153435048512486964
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Commands/Down
+  m_EditorClassIdentifier: 
+  Path: event:/Commands/Down
+  Guid:
+    Data1: -2047127465
+    Data2: 1177164030
+    Data3: -1840980574
+    Data4: -887013215
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-4010929111725256945
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/answer3
+  m_EditorClassIdentifier: 
+  Path: event:/answer3
+  Guid:
+    Data1: 605270978
+    Data2: 1143224127
+    Data3: -476786538
+    Data4: 639018722
+  Banks:
+  - {fileID: 3889270325034762719}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-3015109408354678077
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/BGM/dungeon
+  m_EditorClassIdentifier: 
+  Path: event:/BGM/dungeon
+  Guid:
+    Data1: -1489045665
+    Data2: 1193297285
+    Data3: -522002266
+    Data4: 736008608
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-2259584986587204266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/SE/\uAC00\uC8FD\uC2E0 \uB2EC\uB9AC\uB294 \uC18C\uB9AC"
+  m_EditorClassIdentifier: 
+  Path: "event:/SE/\uAC00\uC8FD\uC2E0 \uB2EC\uB9AC\uB294 \uC18C\uB9AC"
+  Guid:
+    Data1: 1637203254
+    Data2: 1231383175
+    Data3: -1808742758
+    Data4: -73751955
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-2091354334434040458
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SE/bump
+  m_EditorClassIdentifier: 
+  Path: event:/SE/bump
+  Guid:
+    Data1: -793559108
+    Data2: 1087519911
+    Data3: 769725119
+    Data4: -1121880967
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-2051121632861897177
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SE/sword_in
+  m_EditorClassIdentifier: 
+  Path: event:/SE/sword_in
+  Guid:
+    Data1: -17140051
+    Data2: 1110198529
+    Data3: -1794795084
+    Data4: -615306102
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-1989235542619318022
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/SE/\uACE0\uC18D\uC774\uB3D9"
+  m_EditorClassIdentifier: 
+  Path: "event:/SE/\uACE0\uC18D\uC774\uB3D9"
+  Guid:
+    Data1: 1691965226
+    Data2: 1291384424
+    Data3: 1684355750
+    Data4: -1637440463
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-955020414729759963
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SE/magic
+  m_EditorClassIdentifier: 
+  Path: event:/SE/magic
+  Guid:
+    Data1: 38299645
+    Data2: 1117278933
+    Data3: 1056721319
+    Data4: 715195344
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-664474111553993114
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Piano/A
+  m_EditorClassIdentifier: 
+  Path: event:/Piano/A
+  Guid:
+    Data1: 563537546
+    Data2: 1301162723
+    Data3: -2038680655
+    Data4: -1620147374
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-331007527485467656
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Piano/C
+  m_EditorClassIdentifier: 
+  Path: event:/Piano/C
+  Guid:
+    Data1: -563348650
+    Data2: 1158739669
+    Data3: -672799863
+    Data4: -1801899533
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d32cf7c32a3ed8347bac48ef5ed56d82, type: 3}
+  m_Name: FMODStudioCache
+  m_EditorClassIdentifier: 
+  EditorBanks:
+  - {fileID: 5006283783859630282}
+  - {fileID: 5114471913956026640}
+  - {fileID: 3889270325034762719}
+  EditorEvents:
+  - {fileID: 2409203193131053399}
+  - {fileID: -4199212146186214413}
+  - {fileID: -6907729702251888868}
+  - {fileID: -4166670954703938565}
+  - {fileID: -4790281759248220512}
+  - {fileID: 4682288457139398575}
+  - {fileID: -7429136661299360398}
+  - {fileID: 6387582362169882363}
+  - {fileID: 5103448344769582087}
+  - {fileID: -4010929111725256945}
+  - {fileID: -4153435048512486964}
+  - {fileID: -7018922181146055248}
+  - {fileID: 6046319719706410714}
+  - {fileID: 372041938484802786}
+  - {fileID: -6460455821795437680}
+  - {fileID: -3015109408354678077}
+  - {fileID: -6890602527149147669}
+  - {fileID: 8477322948904083031}
+  - {fileID: -6322063284404926488}
+  - {fileID: 8095118748099423384}
+  - {fileID: -5175590276472837238}
+  - {fileID: -6628661716055859475}
+  - {fileID: 2749394677226879545}
+  - {fileID: -2051121632861897177}
+  - {fileID: -2091354334434040458}
+  - {fileID: 3771559446723482110}
+  - {fileID: -955020414729759963}
+  - {fileID: -8135999331081292365}
+  - {fileID: -6996745525728929112}
+  - {fileID: 8071565688539902074}
+  - {fileID: -331007527485467656}
+  - {fileID: -664474111553993114}
+  - {fileID: -4637625177263993224}
+  - {fileID: -7122205327900052524}
+  - {fileID: 3154213835388565110}
+  - {fileID: 4404170079793029726}
+  - {fileID: 7570127888035630557}
+  - {fileID: -1989235542619318022}
+  - {fileID: 4450563723786828996}
+  - {fileID: -2259584986587204266}
+  - {fileID: -5350219759968422970}
+  - {fileID: 4801162069015525600}
+  - {fileID: 203761935565176795}
+  - {fileID: 165390009311649529}
+  EditorParameters: []
+  MasterBanks:
+  - {fileID: 5114471913956026640}
+  StringsBanks:
+  - {fileID: 5006283783859630282}
+  cacheVersion: 131848
+  cacheTime: 638912627074026506
+  SerializableEventsDict:
+  - key: event:/hit
+    index: 0
+  - key: event:/Piano_1
+    index: 1
+  - key: event:/Piano_2
+    index: 2
+  - key: event:/Scene1_mini
+    index: 3
+  - key: event:/wrong3
+    index: 4
+  - key: event:/wrong2
+    index: 5
+  - key: event:/wrong1
+    index: 6
+  - key: event:/answer1
+    index: 7
+  - key: event:/answer2
+    index: 8
+  - key: event:/answer3
+    index: 9
+  - key: event:/Commands/Down
+    index: 10
+  - key: event:/Commands/Right
+    index: 11
+  - key: event:/Commands/Left
+    index: 12
+  - key: event:/Commands/Up
+    index: 13
+  - key: event:/Commands/SE
+    index: 14
+  - key: event:/BGM/dungeon
+    index: 15
+  - key: event:/BGM/peaceful
+    index: 16
+  - key: event:/Mob/karasu
+    index: 17
+  - key: event:/BGM/ending
+    index: 18
+  - key: event:/BGM/karasu
+    index: 19
+  - key: event:/BGM/dance_of_god
+    index: 20
+  - key: event:/SE/rustle
+    index: 21
+  - key: event:/SE/sword_meele
+    index: 22
+  - key: event:/SE/sword_in
+    index: 23
+  - key: event:/SE/bump
+    index: 24
+  - key: event:/SE/ggang
+    index: 25
+  - key: event:/SE/magic
+    index: 26
+  - key: event:/SE/papa
+    index: 27
+  - key: event:/SE/pa
+    index: 28
+  - key: event:/Piano/F
+    index: 29
+  - key: event:/Piano/C
+    index: 30
+  - key: event:/Piano/A
+    index: 31
+  - key: event:/Piano/G
+    index: 32
+  - key: event:/Piano/B
+    index: 33
+  - key: event:/Piano/E
+    index: 34
+  - key: event:/Piano/D
+    index: 35
+  - key: "event:/SE/\uC6CC\uD504"
+    index: 36
+  - key: "event:/SE/\uACE0\uC18D\uC774\uB3D9"
+    index: 37
+  - key: "event:/SE/\uBC14\uC704 \uB5A8\uC5B4\uC9C0\uB294 \uC18C\uB9AC"
+    index: 38
+  - key: "event:/SE/\uAC00\uC8FD\uC2E0 \uB2EC\uB9AC\uB294 \uC18C\uB9AC"
+    index: 39
+  - key: event:/SE/Frog Howling
+    index: 40
+  - key: event:/SE/damaged3
+    index: 41
+  - key: event:/SE/Frog
+    index: 42
+  - key: event:/SE/Jump
+    index: 43
+--- !u!114 &165390009311649529
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SE/Jump
+  m_EditorClassIdentifier: 
+  Path: event:/SE/Jump
+  Guid:
+    Data1: -270074180
+    Data2: 1325861178
+    Data3: -1595577683
+    Data4: 1146928323
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &203761935565176795
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SE/Frog
+  m_EditorClassIdentifier: 
+  Path: event:/SE/Frog
+  Guid:
+    Data1: -668520112
+    Data2: 1209686551
+    Data3: 2137702059
+    Data4: -1376799525
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &372041938484802786
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Commands/Up
+  m_EditorClassIdentifier: 
+  Path: event:/Commands/Up
+  Guid:
+    Data1: 1553997039
+    Data2: 1144589318
+    Data3: 2100387508
+    Data4: 547575989
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &2409203193131053399
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/hit
+  m_EditorClassIdentifier: 
+  Path: event:/hit
+  Guid:
+    Data1: 203957786
+    Data2: 1321891629
+    Data3: 1342935685
+    Data4: 1048584158
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &2749394677226879545
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SE/sword_meele
+  m_EditorClassIdentifier: 
+  Path: event:/SE/sword_meele
+  Guid:
+    Data1: 526520919
+    Data2: 1220896633
+    Data3: -1195174215
+    Data4: -1812634051
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &3154213835388565110
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Piano/E
+  m_EditorClassIdentifier: 
+  Path: event:/Piano/E
+  Guid:
+    Data1: 1791273453
+    Data2: 1298894860
+    Data3: -1224685184
+    Data4: 2093924125
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &3771559446723482110
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SE/ggang
+  m_EditorClassIdentifier: 
+  Path: event:/SE/ggang
+  Guid:
+    Data1: -2045357117
+    Data2: 1084060743
+    Data3: -1400424050
+    Data4: -1891006613
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &3889270325034762719
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/EarTest.bank
+  m_EditorClassIdentifier: 
+  Path: ../hgrm_fmod/Build/Desktop/EarTest.bank
+  Name: EarTest
+  StudioPath: bank:/EarTest
+  lastModified: 638912318376167720
+  FileSizes:
+  - Name: Desktop
+    Value: 165664
+  Exists: 1
+--- !u!114 &4404170079793029726
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Piano/D
+  m_EditorClassIdentifier: 
+  Path: event:/Piano/D
+  Guid:
+    Data1: -1070841351
+    Data2: 1074009784
+    Data3: 1948940173
+    Data4: -1370956473
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &4450563723786828996
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/SE/\uBC14\uC704 \uB5A8\uC5B4\uC9C0\uB294 \uC18C\uB9AC"
+  m_EditorClassIdentifier: 
+  Path: "event:/SE/\uBC14\uC704 \uB5A8\uC5B4\uC9C0\uB294 \uC18C\uB9AC"
+  Guid:
+    Data1: -1401316558
+    Data2: 1092331251
+    Data3: -1994727507
+    Data4: -2137602257
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &4682288457139398575
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/wrong2
+  m_EditorClassIdentifier: 
+  Path: event:/wrong2
+  Guid:
+    Data1: 1704691766
+    Data2: 1274996645
+    Data3: -1640506951
+    Data4: 671889660
+  Banks:
+  - {fileID: 3889270325034762719}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &4801162069015525600
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SE/damaged3
+  m_EditorClassIdentifier: 
+  Path: event:/SE/damaged3
+  Guid:
+    Data1: 1103040122
+    Data2: 1223111258
+    Data3: 1200231322
+    Data4: 1330298475
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &5006283783859630282
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.strings.bank
+  m_EditorClassIdentifier: 
+  Path: ../hgrm_fmod/Build/Desktop/Master.strings.bank
+  Name: Master.strings
+  StudioPath: bank:/Master.strings
+  lastModified: 638912627074026506
+  FileSizes:
+  - Name: Desktop
+    Value: 2580
+  Exists: 1
+--- !u!114 &5103448344769582087
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/answer2
+  m_EditorClassIdentifier: 
+  Path: event:/answer2
+  Guid:
+    Data1: 1416989372
+    Data2: 1111590076
+    Data3: -1316612949
+    Data4: 1641416639
+  Banks:
+  - {fileID: 3889270325034762719}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &5114471913956026640
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.bank
+  m_EditorClassIdentifier: 
+  Path: ../hgrm_fmod/Build/Desktop/Master.bank
+  Name: Master
+  StudioPath: bank:/Master
+  lastModified: 638912627073985760
+  FileSizes:
+  - Name: Desktop
+    Value: 6116736
+  Exists: 1
+--- !u!114 &6046319719706410714
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Commands/Left
+  m_EditorClassIdentifier: 
+  Path: event:/Commands/Left
+  Guid:
+    Data1: -1693943345
+    Data2: 1192621831
+    Data3: 81773961
+    Data4: 1433773320
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &6387582362169882363
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/answer1
+  m_EditorClassIdentifier: 
+  Path: event:/answer1
+  Guid:
+    Data1: 2015477368
+    Data2: 1191664211
+    Data3: 1291242660
+    Data4: 367863792
+  Banks:
+  - {fileID: 3889270325034762719}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &7570127888035630557
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/SE/\uC6CC\uD504"
+  m_EditorClassIdentifier: 
+  Path: "event:/SE/\uC6CC\uD504"
+  Guid:
+    Data1: 619316227
+    Data2: 1237139060
+    Data3: -1382274929
+    Data4: 1959301802
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &8071565688539902074
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Piano/F
+  m_EditorClassIdentifier: 
+  Path: event:/Piano/F
+  Guid:
+    Data1: -544971773
+    Data2: 1085561089
+    Data3: -477541745
+    Data4: 1355164603
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &8095118748099423384
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/BGM/karasu
+  m_EditorClassIdentifier: 
+  Path: event:/BGM/karasu
+  Guid:
+    Data1: -1537170988
+    Data2: 1161366068
+    Data3: -1323584118
+    Data4: 225750304
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &8477322948904083031
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Mob/karasu
+  m_EditorClassIdentifier: 
+  Path: event:/Mob/karasu
+  Guid:
+    Data1: 907776745
+    Data2: 1185775381
+    Data3: 2018936979
+    Data4: -202562688
+  Banks:
+  - {fileID: 5114471913956026640}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0

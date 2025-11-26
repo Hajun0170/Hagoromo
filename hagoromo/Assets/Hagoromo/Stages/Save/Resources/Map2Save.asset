@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a1d4d21e27f00f4cb2c7b0a42d25764, type: 3}
+  m_Name: Map2Save
+  m_EditorClassIdentifier: 
+  Clear: 0
+  isDummy: 0
+  fstEntre: 0
+  feather1: 0
+  god1: 0
+  piano: 0
+  base_scrd: 0
+  piano_feather_count: 0
+  piano_feather_max: 4
+  god2: 0
+  god3: 0
+  feather2: 0
+  push: 0
+  feather3: 0
+  god4: 0
+  feather4: 0
+  sahae: 0
+  hiddenRoom: 0
